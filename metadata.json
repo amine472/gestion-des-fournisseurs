@@ -1,0 +1,8 @@
+{
+  "name": "Gestion des Fournisseurs",
+  "description": "Plateforme professionnelle de gestion des fournisseurs, contacts, activités et exports multi-formats avec synchronisation silencieuse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
